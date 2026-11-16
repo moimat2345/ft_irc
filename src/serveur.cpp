@@ -6,7 +6,7 @@
 /*   By: mateon <mateon@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 20:11:26 by mateon            #+#    #+#             */
-/*   Updated: 2026/11/11 19:21:10 by mateon           ###   ########.fr       */
+/*   Updated: 2026/11/16 16:50:46 by mateon           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -144,20 +144,7 @@ Server::Server(int port, const std::string &password)
 
 	try {
 		setupSocket();
-
-		_commands["PASS"] = &Server::cmdPass;
-		_commands["NICK"] = &Server::cmdNick;
-		_commands["USER"] = &Server::cmdUser;
-		_commands["JOIN"] = &Server::cmdJoin;
-		_commands["PART"] = &Server::cmdPart;
-		_commands["PRIVMSG"] = &Server::cmdPrivmsg;
-		_commands["QUIT"] = &Server::cmdQuit;
-		_commands["KICK"] = &Server::cmdKick;
-		_commands["INVITE"] = &Server::cmdInvite;
-		_commands["TOPIC"] = &Server::cmdTopic;
-		_commands["MODE"] = &Server::cmdMode;
-	}
-	catch (...) {
+	} catch (...) {
 		if (_listenFd != -1)
 			close(_listenFd);
 		throw ;
