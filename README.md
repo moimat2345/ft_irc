@@ -166,7 +166,6 @@ TOPIC #42 :Welcome to the channel
 - [Explanation of core socket functions](https://www.tutorialspoint.com/unix_sockets/socket_core_functions.htm)
 - `man 2 socket`, `man 2 bind`, `man 2 listen`, `man 2 accept`, `man 2 recv`, `man 2 send`, `man 2 poll`, `man 2 fcntl`
 - [irssi](https://github.com/irssi/irssi): the reference IRC client used for testing.
-- Subject of the project: [ft_irc.en.subject (1).pdf](<ft_irc.en.subject (1).pdf>)
 
 ### Use of AI
 
