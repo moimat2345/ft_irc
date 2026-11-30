@@ -68,7 +68,6 @@ Our reference client is **[irssi](https://github.com/irssi/irssi)**. Only the se
 | `src/message.cpp` | Parsing of a raw line into a command and its parameters |
 | `header/` | Headers of the classes above and shared includes / log macros |
 
-More details are available in [architecture.md](architecture.md) (the `poll()` loop and the life of a message), [plan.md](plan.md) (project plan) and [devlog.md](devlog.md) (development log).
 
 ## Instructions
 
@@ -171,7 +170,7 @@ TOPIC #42 :Welcome to the channel
 
 ### Use of AI
 
-AI (Claude, through Claude Code) was used as a **helper**, not as a replacement for understanding the code. It was used for:
+AI was used for:
 
 - **Explaining concepts**: how `poll()` and non-blocking sockets work, how IRC messages and numeric replies are structured.
 - **Code review**: reading the existing code to find bugs (for example NULL dereferences, iterator invalidation when erasing from a `std::map`, wrong MODE broadcast format) that we then fixed and tested ourselves.
